@@ -4,11 +4,11 @@ collection: publications
 permalink: /publication/2024-03-22-Rethinking-5
 excerpt: 'Robotic grasping is a primitive skill for complex tasks and is fundamental to intelligence. For general 6-Dof grasping, most previous methods directly extract scene-level semantic or geometric information, while few of them consider the suitability for various downstream applications, such as target-oriented grasping.  ...'
 date: 2024-03-22
-venue: arXiv preprint
-paperurl: https://arxiv.org/pdf/2403.15054
+venue: 'Pattern Recognition, 170: 112088'
+paperurl: https://www.sciencedirect.com/science/article/pii/S0031320325007484
 paperurltext: '[pdf]'
 # paperbibtex: 
-citation: 'Pengwei Xie, Siang Chen, Wei Tang, Dingchang Hu, Wenming Yang, Guijin Wang. (2024). Rethinking 6-Dof Grasp Detection: A Flexible Framework for High-Quality Grasping. arXiv preprint arXiv:2403.15054.'
+citation: 'Pengwei Xie, Siang Chen, Wei Tang, Kaiqin Yang, Guijin Wang. (2026). Rethinking 6-DoF Grasp Detection: A Flexible Framework for High-Quality Grasping. Pattern Recognition, 170: 112088.'
 ---
 ## Abstract
 

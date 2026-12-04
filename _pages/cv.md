@@ -11,8 +11,9 @@ redirect_from:
 
 Education
 ======
-* Ph.D in Department of Electronic Engineering, Tsinghua University, 2026 (expected)
-* B.S. in Department of Electronic Engineering, Tsinghua University, 2021
+* Ph.D. in Information and Communication Engineering, Department of Electronic Engineering, Tsinghua University, 2026
+  * Advisor: Prof. Guijin Wang
+* B.Eng. in Electronic Engineering, Department of Electronic Engineering, Tsinghua University, 2021
 
 Publications
 ======
@@ -34,18 +35,20 @@ Teaching
   
 Skills
 ======
-* python
-  * deep learning
-  * reinforcement learning
+* Python
+  * Deep learning
+  * Reinforcement learning
 * C++
 * Robotics
   * Manipulation
-  * ROS-based Robot Arm Control
+  * ROS-based robot arm control
 
-InternShip
+Internships
 ======
-* Spring 2023 - Now: Shanghai AI Lab
-  * Robot Manipulation and Planning
+* Tencent (upcoming)
+  * World models, reinforcement learning and game agents
+* Spring 2023 - Present: Shanghai AI Laboratory
+  * Robot manipulation and planning
 * Fall 2020 - Spring 2021: SenseTime Group
   * Development of an automated iterative framework for deep learning
 
@@ -58,5 +61,12 @@ Awards
 
 Scholarly Reviews
 ======
+* IEEE Transactions on Mechatronics (T-MECH)
+* IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)
 * IEEE Robotics and Automation Letters (RA-L)
-* IEEE International Conference on Robotics and Automation(ICRA) 2023
+* IEEE Robotics and Automation Society (RAS)
+* IEEE International Conference on Robotics and Automation (ICRA)
+* IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+* AAAI Conference on Artificial Intelligence (AAAI)
+* IEEE Transactions on Systems, Man, and Cybernetics: Systems (SMCA)
+* Neurocomputing
