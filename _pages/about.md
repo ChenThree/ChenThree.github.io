@@ -18,23 +18,22 @@ redirect_from:
       <p class="home-intro__tagline">Robot Manipulation · Embodied AI · 3D Scene Understanding</p>
 
       <p>
-        I received my Ph.D. degree from the <a href="http://image.ee.tsinghua.edu.cn/">Visual Computing Laboratory</a>,
-        Department of Electronic Engineering, Tsinghua University in 2026, advised by Prof. Guijin Wang.
-        Before that, I received my B.Eng. degree from the Department of Electronic Engineering,
-        Tsinghua University in 2021.
+        I am a Ph.D. graduate of the <a href="http://image.ee.tsinghua.edu.cn/">Visual Computing Laboratory</a>,
+        Department of Electronic Engineering, Tsinghua University, where I was advised by Prof. Guijin Wang.
+        I received my B.Eng. degree from the same department in 2021.
       </p>
 
       <p>
         My research centers on <strong>robot manipulation</strong> and <strong>embodied AI</strong>, with a focus on
-        building efficient and generalizable 6-DoF grasping methods for complex scenes. My dissertation,
-        <em>Efficient Robotic Grasping Methods for Complex Scenes</em>, develops a unified pipeline from perception
+        efficient and generalizable 6-DoF grasping in complex scenes. My dissertation,
+        <em>Efficient Robotic Grasping Methods for Complex Scenes</em>, builds a unified pipeline from perception
         to decision making: 2D heatmaps for efficient static grasping, a 3D normalized local region representation
-        for generalization across cameras, grippers and platforms, and a 4D spatio-temporal grasp field for
+        that generalizes across cameras, grippers and platforms, and a 4D spatio-temporal grasp field for
         closed-loop dynamic grasping.
       </p>
 
       <p>
-        I am joining <strong>Tencent</strong> to work on world models, reinforcement learning and game agents.
+        I will join <strong>Tencent</strong> to work on world models, reinforcement learning and game agents.
         Feel free to reach out for collaboration.
       </p>
 
@@ -179,6 +178,7 @@ redirect_from:
           <span class="home-pub__venue">CoRL 2024</span>
           <h4 class="home-pub__title">Region-aware Grasp Framework with Normalized Grasp Space for Efficient 6-DoF Grasping</h4>
           <p class="home-pub__authors"><strong>Siang Chen</strong>, Pengwei Xie, Wei Tang, Dingchang Hu, Yixiang Dai, Guijin Wang</p>
+          <p class="home-pub__note">Best scene-level accuracy on GraspNet-1Billion under both cameras, at about 50 FPS.</p>
           <div class="home-pub__links">
             <a href="https://arxiv.org/abs/2406.01767">Paper</a>
             <a href="https://github.com/THU-VCLab/RegionNormalizedGrasp">Code</a>
@@ -299,6 +299,7 @@ redirect_from:
           <span class="home-pub__venue">arXiv 2026</span>
           <h4 class="home-pub__title">MG-Grasp: Metric-Scale Geometric 6-DoF Grasping Framework with Sparse RGB Observations</h4>
           <p class="home-pub__authors">Kangxu Wang, <strong>Siang Chen</strong>, Chenxing Jiang, Shaojie Shen, Yixiang Dai, Guijin Wang</p>
+          <p class="home-pub__note">Depth-free 6-DoF grasping from sparse RGB; state-of-the-art among RGB-based methods.</p>
           <div class="home-pub__links">
             <a href="https://arxiv.org/abs/2603.16270">Paper</a>
           </div>
@@ -309,7 +310,8 @@ redirect_from:
         <div class="home-pub__body">
           <span class="home-pub__venue">IROS 2026</span>
           <h4 class="home-pub__title">OSR-Grasp: One-shot 3D Grasp Pose Estimation via Reordering for Robotic Manipulation</h4>
-          <p class="home-pub__authors">Dingchang Hu, <strong>Siang Chen</strong>, Yixiang Dai, et al.</p>
+          <p class="home-pub__authors">Dingchang Hu, <strong>Siang Chen</strong>, Yixiang Dai, Huazhong Yang, Guijin Wang</p>
+          <p class="home-pub__note">Task-oriented grasp transfer to novel objects from a single annotated example.</p>
           <div class="home-pub__links">
             <a href="https://doi.org/10.1109/IROS61738.2026.11777297">Paper</a>
           </div>
@@ -344,6 +346,7 @@ redirect_from:
           <span class="home-pub__venue">RA-L 2026</span>
           <h4 class="home-pub__title">WaterSplat-SLAM: Photorealistic Monocular SLAM in Underwater Environment</h4>
           <p class="home-pub__authors">Kangxu Wang, Shaofeng Zou, Chenxing Jiang, Yixiang Dai, <strong>Siang Chen</strong>, Shaojie Shen, Guijin Wang</p>
+          <p class="home-pub__note">Monocular underwater SLAM with robust tracking and photorealistic dense mapping.</p>
           <div class="home-pub__links">
             <a href="https://arxiv.org/abs/2604.04642">Paper</a>
           </div>
@@ -355,6 +358,7 @@ redirect_from:
           <span class="home-pub__venue">TCSVT 2024</span>
           <h4 class="home-pub__title">Query-Guided Support Prototypes for Few-Shot 3D Indoor Segmentation</h4>
           <p class="home-pub__authors">Dingchang Hu, <strong>Siang Chen</strong>, Huazhong Yang, Guijin Wang</p>
+          <p class="home-pub__note">Few-shot 3D indoor segmentation guided by support prototypes.</p>
           <div class="home-pub__links">
             <a href="https://ieeexplore.ieee.org/abstract/document/10295521">Paper</a>
           </div>
@@ -366,6 +370,7 @@ redirect_from:
           <span class="home-pub__venue">RA-L 2025</span>
           <h4 class="home-pub__title">Variation-Robust Few-Shot 3D Affordance Segmentation for Robotic Manipulation</h4>
           <p class="home-pub__authors">Dingchang Hu, Tianyu Sun, Pengwei Xie, <strong>Siang Chen</strong>, Huazhong Yang, Guijin Wang</p>
+          <p class="home-pub__note">Few-shot 3D affordance segmentation robust to shape variation.</p>
           <div class="home-pub__links">
             <a href="https://ieeexplore.ieee.org/abstract/document/10819648">Paper</a>
           </div>
