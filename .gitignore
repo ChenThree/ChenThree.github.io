@@ -7,3 +7,8 @@ Gemfile.lock
 # Local copy of the dissertation, not tracked
 *.pdf
 
+# Local Jekyll preview environment
+vendor/bundle/
+.bundle/
+setup_jekyll.sh
+

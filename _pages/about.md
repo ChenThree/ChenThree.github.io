@@ -114,12 +114,13 @@ redirect_from:
 
       <article class="home-pub">
         <div class="home-pub__media">
-          <img src="{{ base_path }}/images/hggd.jpg" alt="HGGD framework">
+          <img src="{{ base_path }}/images/real-clear.jpg" alt="Real-robot clutter clearing sequence">
         </div>
         <div class="home-pub__body">
           <span class="home-pub__venue">RA-L 2023</span>
           <h4 class="home-pub__title">Efficient Heatmap-Guided 6-DoF Grasp Detection in Cluttered Scenes</h4>
           <p class="home-pub__authors"><strong>Siang Chen</strong>, Wei Tang, Pengwei Xie, Wenming Yang, Guijin Wang</p>
+          <p class="home-pub__note">5.9 ms per frame on an RTX 3090; 94.1% grasp success and 100% scene completion in real-robot clutter clearing.</p>
           <div class="home-pub__links">
             <a href="https://ieeexplore.ieee.org/abstract/document/10168242">Paper</a>
             <a href="https://github.com/THU-VCLab/HGGD">Code</a>
@@ -129,11 +130,14 @@ redirect_from:
       </article>
 
       <article class="home-pub">
+        <div class="home-pub__media">
+          <img src="{{ base_path }}/images/hggd.jpg" alt="E3GNet hierarchical heatmap framework">
+        </div>
         <div class="home-pub__body">
           <span class="home-pub__venue">ISCAS 2025</span>
           <h4 class="home-pub__title">Efficient End-to-End 6-DoF Grasp Detection Framework for Edge Devices with Hierarchical Heatmaps and Feature Propagation</h4>
           <p class="home-pub__authors">Kaiqin Yang, Yixiang Dai, Guijin Wang, <strong>Siang Chen</strong></p>
-          <p class="home-pub__note">Corresponding author.</p>
+          <p class="home-pub__note">Corresponding author. Real-time 6-DoF grasp detection on edge devices.</p>
           <div class="home-pub__links">
             <a href="https://arxiv.org/abs/2410.22980">Paper</a>
           </div>
@@ -141,10 +145,14 @@ redirect_from:
       </article>
 
       <article class="home-pub">
+        <div class="home-pub__media">
+          <img src="{{ base_path }}/images/cross-camera.jpg" alt="Cross-camera grasp detection comparison">
+        </div>
         <div class="home-pub__body">
           <span class="home-pub__venue">IROS 2025</span>
           <h4 class="home-pub__title">Region-Centric 6-DoF Grasp Detection: A Data-Efficient Solution for Cluttered Scenes</h4>
           <p class="home-pub__authors"><strong>Siang Chen</strong>, Wei Tang, Pengwei Xie, Dingchang Hu, Wenming Yang, Guijin Wang</p>
+          <p class="home-pub__note">Remains accurate when trained on a fraction of the data, and transfers across cameras without fine-tuning.</p>
           <div class="home-pub__links">
             <a href="https://www.youtube.com/watch?v=M17wfPsagN8">Video</a>
           </div>
@@ -222,7 +230,7 @@ redirect_from:
 
       <article class="home-pub">
         <div class="home-pub__media">
-          <img src="{{ base_path }}/images/graspfield.jpg" alt="Spatio-temporal grasp field framework">
+          <img src="{{ base_path }}/images/real-dynamic.jpg" alt="Real-robot dynamic grasping">
         </div>
         <div class="home-pub__body">
           <span class="home-pub__venue">RA-L 2025</span>
