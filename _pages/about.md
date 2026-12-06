@@ -130,7 +130,7 @@ redirect_from:
 
       <article class="home-pub">
         <div class="home-pub__media">
-          <img src="{{ base_path }}/images/hggd.jpg" alt="E3GNet hierarchical heatmap framework">
+          <img src="{{ base_path }}/images/e3gnet.jpg" alt="E3GNet framework">
         </div>
         <div class="home-pub__body">
           <span class="home-pub__venue">ISCAS 2025</span>
@@ -145,7 +145,7 @@ redirect_from:
 
       <article class="home-pub">
         <div class="home-pub__media">
-          <img src="{{ base_path }}/images/cross-camera.jpg" alt="Cross-camera grasp detection comparison">
+          <img src="{{ base_path }}/images/cross-camera.jpg" alt="Grasp predictions across gripper scales">
         </div>
         <div class="home-pub__body">
           <span class="home-pub__venue">IROS 2025</span>
