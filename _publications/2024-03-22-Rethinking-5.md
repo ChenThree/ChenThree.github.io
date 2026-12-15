@@ -3,7 +3,7 @@ title: "Rethinking 6-Dof Grasp Detection: A Flexible Framework for High-Quality 
 collection: publications
 permalink: /publication/2024-03-22-Rethinking-5
 excerpt: 'Robotic grasping is a primitive skill for complex tasks and is fundamental to intelligence. For general 6-Dof grasping, most previous methods directly extract scene-level semantic or geometric information, while few of them consider the suitability for various downstream applications, such as target-oriented grasping.  ...'
-date: 2024-03-22
+date: 2026-02-01
 venue: 'Pattern Recognition, 170: 112088'
 paperurl: https://www.sciencedirect.com/science/article/pii/S0031320325007484
 paperurltext: '[pdf]'

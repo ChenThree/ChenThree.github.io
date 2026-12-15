@@ -12,3 +12,6 @@ vendor/bundle/
 .bundle/
 setup_jekyll.sh
 
+
+# Sass cache
+.sass-cache/

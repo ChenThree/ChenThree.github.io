@@ -1,7 +1,6 @@
 ---
 permalink: /
 layout: splash
-title: "Siang Chen"
 author_profile: false
 redirect_from:
   - /about/
@@ -75,11 +74,11 @@ redirect_from:
         <span class="home-news__text"><strong>WaterSplat-SLAM</strong> is accepted to <strong>IEEE RA-L</strong>.</span>
       </li>
       <li>
-        <span class="home-news__date">2025.12</span>
+        <span class="home-news__date">2025.09</span>
         <span class="home-news__text"><strong>Rainbow Delay Compensation</strong> is accepted to <strong>NeurIPS 2025</strong>.</span>
       </li>
       <li>
-        <span class="home-news__date">2025.09</span>
+        <span class="home-news__date">2025.08</span>
         <span class="home-news__text"><strong>APeG</strong> is accepted to <strong>IEEE RA-L</strong>.</span>
       </li>
       <li>

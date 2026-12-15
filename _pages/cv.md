@@ -11,13 +11,13 @@ redirect_from:
 
 Education
 ======
-* Ph.D. in Information and Communication Engineering, Department of Electronic Engineering, Tsinghua University, 2026
+* Ph.D. in Information and Communication Engineering, Department of Electronic Engineering, Tsinghua University, 2021 – 2026
   * Advisor: Prof. Guijin Wang
-* B.Eng. in Electronic Engineering, Department of Electronic Engineering, Tsinghua University, 2021
+* B.Eng. in Electronic Engineering, Department of Electronic Engineering, Tsinghua University, 2017 – 2021
 
 Publications
 ======
-  <ul>{% for post in site.publications %}
+  <ul>{% for post in site.publications reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
   
