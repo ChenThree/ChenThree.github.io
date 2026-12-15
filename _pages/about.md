@@ -18,22 +18,9 @@ redirect_from:
 
       <p>
         I am a Ph.D. graduate of the <a href="http://image.ee.tsinghua.edu.cn/">Visual Computing Laboratory</a>,
-        Department of Electronic Engineering, Tsinghua University, where I was advised by Prof. Guijin Wang.
-        I received my B.Eng. degree from the same department in 2021.
-      </p>
-
-      <p>
-        My research centers on <strong>robot manipulation</strong> and <strong>embodied AI</strong>, with a focus on
-        efficient and generalizable 6-DoF grasping in complex scenes. My dissertation,
-        <em>Efficient Robotic Grasping Methods for Complex Scenes</em>, builds a unified pipeline from perception
-        to decision making: 2D heatmaps for efficient static grasping, a 3D normalized local region representation
-        that generalizes across cameras, grippers and platforms, and a 4D spatio-temporal grasp field for
-        closed-loop dynamic grasping.
-      </p>
-
-      <p>
-        I will join <strong>Tencent</strong> to work on world models, reinforcement learning and game agents.
-        Feel free to reach out for collaboration.
+        Department of Electronic Engineering, Tsinghua University, advised by Prof. Guijin Wang.
+        My research focuses on robot manipulation, embodied AI and 3D scene understanding, and I will join
+        <strong>Tencent</strong> to work on world models, reinforcement learning and game agents.
       </p>
 
       <div class="home-intro__links">
@@ -105,55 +92,39 @@ redirect_from:
         <h3 class="home-topic__name">Efficient 6-DoF Grasp Detection</h3>
       </div>
       <p class="home-topic__desc">
-        Moving global scene understanding into image space with grasp localization heatmaps, so that
-        computation concentrates on a few high-response regions. 5.9 ms per frame on an RTX 3090, and
-        deployable on edge platforms.
+        Grasp detection for cluttered scenes, from heatmap-guided global-to-local search to edge deployment.
       </p>
 
       <article class="home-pub">
-        <div class="home-pub__media">
-          <img src="{{ base_path }}/images/real-clear.jpg" alt="Real-robot clutter clearing sequence">
-        </div>
-        <div class="home-pub__body">
-          <span class="home-pub__venue">RA-L 2023</span>
-          <h4 class="home-pub__title">Efficient Heatmap-Guided 6-DoF Grasp Detection in Cluttered Scenes</h4>
-          <p class="home-pub__authors"><strong>Siang Chen</strong>, Wei Tang, Pengwei Xie, Wenming Yang, Guijin Wang</p>
-          <p class="home-pub__note">5.9 ms per frame on an RTX 3090; 94.1% grasp success and 100% scene completion in real-robot clutter clearing.</p>
-          <div class="home-pub__links">
-            <a href="https://ieeexplore.ieee.org/abstract/document/10168242">Paper</a>
-            <a href="https://github.com/THU-VCLab/HGGD">Code</a>
-            <a href="https://www.youtube.com/watch?v=V8gG1eHbrsU">Video</a>
-          </div>
+        <span class="home-pub__venue">RA-L 2023</span>
+        <h4 class="home-pub__title">Efficient Heatmap-Guided 6-DoF Grasp Detection in Cluttered Scenes</h4>
+        <p class="home-pub__authors"><strong>Siang Chen</strong><sup>*</sup>, Wei Tang<sup>*</sup>, Pengwei Xie, Wenming Yang, Guijin Wang</p>
+        <p class="home-pub__note">Heatmap-guided grasp detection that concentrates computation on a few graspable regions.</p>
+        <div class="home-pub__links">
+          <a href="https://ieeexplore.ieee.org/abstract/document/10168242">Paper</a>
+          <a href="https://github.com/THU-VCLab/HGGD">Code</a>
+          <a href="https://www.youtube.com/watch?v=V8gG1eHbrsU">Video</a>
         </div>
       </article>
 
       <article class="home-pub">
-        <div class="home-pub__media">
-          <img src="{{ base_path }}/images/e3gnet.jpg" alt="E3GNet framework">
-        </div>
-        <div class="home-pub__body">
-          <span class="home-pub__venue">ISCAS 2025</span>
-          <h4 class="home-pub__title">Efficient End-to-End 6-DoF Grasp Detection Framework for Edge Devices with Hierarchical Heatmaps and Feature Propagation</h4>
-          <p class="home-pub__authors">Kaiqin Yang, Yixiang Dai, Guijin Wang, <strong>Siang Chen</strong></p>
-          <p class="home-pub__note">Corresponding author. Real-time 6-DoF grasp detection on edge devices.</p>
-          <div class="home-pub__links">
-            <a href="https://arxiv.org/abs/2410.22980">Paper</a>
-          </div>
+        <span class="home-pub__venue">IROS 2025</span>
+        <h4 class="home-pub__title">Region-Centric 6-DoF Grasp Detection: A Data-Efficient Solution for Cluttered Scenes</h4>
+        <p class="home-pub__authors"><strong>Siang Chen</strong>, Wei Tang, Pengwei Xie, Dingchang Hu, Wenming Yang, Guijin Wang</p>
+        <p class="home-pub__note">Region-centric grasp detection that stays data-efficient in cluttered scenes.</p>
+        <div class="home-pub__links">
+          <a href="https://doi.org/10.1109/IROS60139.2025.11247295">Paper</a>
+          <a href="https://www.youtube.com/watch?v=M17wfPsagN8">Video</a>
         </div>
       </article>
 
       <article class="home-pub">
-        <div class="home-pub__media">
-          <img src="{{ base_path }}/images/cross-camera.jpg" alt="Grasp predictions across gripper scales">
-        </div>
-        <div class="home-pub__body">
-          <span class="home-pub__venue">IROS 2025</span>
-          <h4 class="home-pub__title">Region-Centric 6-DoF Grasp Detection: A Data-Efficient Solution for Cluttered Scenes</h4>
-          <p class="home-pub__authors"><strong>Siang Chen</strong>, Wei Tang, Pengwei Xie, Dingchang Hu, Wenming Yang, Guijin Wang</p>
-          <p class="home-pub__note">Remains accurate when trained on a fraction of the data, and transfers across cameras without fine-tuning.</p>
-          <div class="home-pub__links">
-            <a href="https://www.youtube.com/watch?v=M17wfPsagN8">Video</a>
-          </div>
+        <span class="home-pub__venue">ISCAS 2025</span>
+        <h4 class="home-pub__title">Efficient End-to-End 6-DoF Grasp Detection Framework for Edge Devices with Hierarchical Heatmaps and Feature Propagation</h4>
+        <p class="home-pub__authors">Kaiqin Yang, Yixiang Dai, Guijin Wang, <strong>Siang Chen</strong><sup>&dagger;</sup></p>
+        <p class="home-pub__note">An end-to-end 6-DoF grasp detection framework for edge devices.</p>
+        <div class="home-pub__links">
+          <a href="https://arxiv.org/abs/2410.22980">Paper</a>
         </div>
       </article>
     </div>
@@ -164,54 +135,40 @@ redirect_from:
         <h3 class="home-topic__name">Generalizable Grasp Representation</h3>
       </div>
       <p class="home-topic__desc">
-        A normalized grasp space built on the physical gripper scale decouples local observations from camera
-        intrinsics and gripper dimensions at the representation level, so one set of weights transfers across
-        cameras, grippers and robot platforms without fine-tuning.
+        Grasp representations that transfer across cameras, grippers, tasks and robot platforms.
       </p>
 
       <article class="home-pub">
-        <div class="home-pub__media">
-          <img src="{{ base_path }}/images/rngnet.jpg" alt="Normalized grasp space">
-        </div>
-        <div class="home-pub__body">
-          <span class="home-pub__venue">CoRL 2024</span>
-          <h4 class="home-pub__title">Region-aware Grasp Framework with Normalized Grasp Space for Efficient 6-DoF Grasping</h4>
-          <p class="home-pub__authors"><strong>Siang Chen</strong>, Pengwei Xie, Wei Tang, Dingchang Hu, Yixiang Dai, Guijin Wang</p>
-          <p class="home-pub__note">Best scene-level accuracy on GraspNet-1Billion under both cameras, at about 50 FPS.</p>
-          <div class="home-pub__links">
-            <a href="https://arxiv.org/abs/2406.01767">Paper</a>
-            <a href="https://github.com/THU-VCLab/RegionNormalizedGrasp">Code</a>
-            <a href="https://www.youtube.com/watch?v=RyozevPocX4">Video</a>
-          </div>
+        <span class="home-pub__venue">CoRL 2024</span>
+        <h4 class="home-pub__title">Region-aware Grasp Framework with Normalized Grasp Space for Efficient 6-DoF Grasping</h4>
+        <p class="home-pub__authors"><strong>Siang Chen</strong><sup>*</sup>, Pengwei Xie<sup>*</sup>, Wei Tang, Dingchang Hu, Yixiang Dai, Guijin Wang</p>
+        <p class="home-pub__note">A normalized grasp space that generalizes across cameras, grippers and platforms.</p>
+        <div class="home-pub__links">
+          <a href="https://arxiv.org/abs/2406.01767">Paper</a>
+          <a href="https://github.com/THU-VCLab/RegionNormalizedGrasp">Code</a>
+          <a href="https://www.youtube.com/watch?v=RyozevPocX4">Video</a>
         </div>
       </article>
 
       <article class="home-pub">
-        <div class="home-pub__media">
-          <img src="{{ base_path }}/images/target-oriented.jpg" alt="Target-oriented grasping comparison">
-        </div>
-        <div class="home-pub__body">
-          <span class="home-pub__venue">Pattern Recognition 2026</span>
-          <h4 class="home-pub__title">Rethinking 6-DoF Grasp Detection: A Flexible Framework for High-Quality Grasping</h4>
-          <p class="home-pub__authors">Pengwei Xie, <strong>Siang Chen</strong>, Wei Tang, Kaiqin Yang, Guijin Wang</p>
-          <p class="home-pub__note">Co-first author, project leader.</p>
-          <div class="home-pub__links">
-            <a href="https://www.sciencedirect.com/science/article/pii/S0031320325007484">Paper</a>
-            <a href="https://github.com/THU-VCLab/FlexLoG">Code</a>
-            <a href="https://www.youtube.com/watch?v=9g1K2-C8koc">Video</a>
-          </div>
+        <span class="home-pub__venue">Pattern Recognition 2026</span>
+        <h4 class="home-pub__title">Rethinking 6-DoF Grasp Detection: A Flexible Framework for High-Quality Grasping</h4>
+        <p class="home-pub__authors">Pengwei Xie<sup>*</sup>, <strong>Siang Chen</strong><sup>*</sup>, Wei Tang<sup>*</sup>, Kaiqin Yang, Guijin Wang</p>
+        <p class="home-pub__note">A flexible framework for both scene-level and target-oriented grasping.</p>
+        <div class="home-pub__links">
+          <a href="https://www.sciencedirect.com/science/article/pii/S0031320325007484">Paper</a>
+          <a href="https://github.com/THU-VCLab/FlexLoG">Code</a>
+          <a href="https://www.youtube.com/watch?v=9g1K2-C8koc">Video</a>
         </div>
       </article>
 
       <article class="home-pub">
-        <div class="home-pub__body">
-          <span class="home-pub__venue">ECCVW 2024</span>
-          <h4 class="home-pub__title">Target-Oriented Object Grasping via Multimodal Human Guidance</h4>
-          <p class="home-pub__authors">Pengwei Xie, <strong>Siang Chen</strong>, Dingchang Hu, Yixiang Dai, Kaiqin Yang, Guijin Wang</p>
-          <p class="home-pub__note">Project leader.</p>
-          <div class="home-pub__links">
-            <a href="https://arxiv.org/abs/2408.11138">Paper</a>
-          </div>
+        <span class="home-pub__venue">ISCAS 2026</span>
+        <h4 class="home-pub__title">Visual Geometric 6-DoF Grasping: A Multi-View Framework with Sparse RGB Observations</h4>
+        <p class="home-pub__authors">Yixiang Dai, Kaiqin Yang, Haoran Zhu, Ruiyang Li, Yongjiang Zhao, Xiaobing Feng, Huimin Ma, <strong>Siang Chen</strong><sup>&dagger;</sup>, Guijin Wang</p>
+        <p class="home-pub__note">Depth-free 6-DoF grasping from sparse RGB observations.</p>
+        <div class="home-pub__links">
+          <a href="https://doi.org/10.1109/ISCAS66217.2026.11562096">Paper</a>
         </div>
       </article>
     </div>
@@ -219,163 +176,58 @@ redirect_from:
     <div class="home-topic">
       <div class="home-topic__head">
         <span class="home-topic__index">03</span>
-        <h3 class="home-topic__name">Dynamic Grasping and Closed-Loop Policy</h3>
+        <h3 class="home-topic__name">Policy Learning and Dynamic Grasping</h3>
       </div>
       <p class="home-topic__desc">
-        Extending executable grasp candidates to the temporal dimension: a flexible grasp probe with
-        rotation-equivariant encoding for pose robustness, and a 4D spatio-temporal grasp tube that associates
-        candidates across frames for stable closed-loop decisions.
+        Reinforcement learning for manipulation: from articulated objects and dynamic grasping to language-guided policies.
       </p>
 
       <article class="home-pub">
-        <div class="home-pub__media">
-          <img src="{{ base_path }}/images/real-dynamic.jpg" alt="Real-robot dynamic grasping">
-        </div>
-        <div class="home-pub__body">
-          <span class="home-pub__venue">RA-L 2025</span>
-          <h4 class="home-pub__title">GAP-RL: Grasps as Points for RL Towards Dynamic Object Grasping</h4>
-          <p class="home-pub__authors">Pengwei Xie, <strong>Siang Chen</strong>, Qianrun Chen, Wei Tang, Dingchang Hu, Yixiang Dai, Rui Chen, Guijin Wang</p>
-          <p class="home-pub__note">Co-first author, project leader.</p>
-          <div class="home-pub__links">
-            <a href="http://arxiv.org/abs/2410.03509">Paper</a>
-            <a href="https://github.com/THU-VCLab/GAP-RL">Code</a>
-          </div>
+        <span class="home-pub__venue">RA-L 2023</span>
+        <h4 class="home-pub__title">Part-Guided 3D RL for Sim2Real Articulated Object Manipulation</h4>
+        <p class="home-pub__authors">Pengwei Xie<sup>*</sup>, Rui Chen<sup>*</sup>, <strong>Siang Chen</strong><sup>*</sup>, Yuzhe Qin, Fanbo Xiang, Tianyu Sun, Jing Xu, Guijin Wang, Hao Su</p>
+        <p class="home-pub__note">Part-guided 3D reinforcement learning for articulated object manipulation.</p>
+        <div class="home-pub__links">
+          <a href="https://ieeexplore.ieee.org/abstract/document/10242361">Paper</a>
+          <a href="https://github.com/THU-VCLab/Part-Guided-3D-RL-for-Sim2Real-Articulated-Object-Manipulation">Code</a>
+          <a href="https://www.youtube.com/watch?v=b8KvOjlGNJs">Video</a>
         </div>
       </article>
 
       <article class="home-pub">
-        <div class="home-pub__body">
-          <span class="home-pub__venue">RA-L 2023</span>
-          <h4 class="home-pub__title">Part-Guided 3D RL for Sim2Real Articulated Object Manipulation</h4>
-          <p class="home-pub__authors">Pengwei Xie, Rui Chen, <strong>Siang Chen</strong>, Yuzhe Qin, Fanbo Xiang, Tianyu Sun, Jing Xu, Guijin Wang, Hao Su</p>
-          <p class="home-pub__note">Co-first author.</p>
-          <div class="home-pub__links">
-            <a href="https://ieeexplore.ieee.org/abstract/document/10242361">Paper</a>
-            <a href="https://github.com/THU-VCLab/Part-Guided-3D-RL-for-Sim2Real-Articulated-Object-Manipulation">Code</a>
-            <a href="https://www.youtube.com/watch?v=b8KvOjlGNJs">Video</a>
-          </div>
+        <span class="home-pub__venue">RA-L 2025</span>
+        <h4 class="home-pub__title">GAP-RL: Grasps as Points for RL Towards Dynamic Object Grasping</h4>
+        <p class="home-pub__authors">Pengwei Xie<sup>*</sup>, <strong>Siang Chen</strong><sup>*</sup>, Qianrun Chen, Wei Tang, Dingchang Hu, Yixiang Dai, Rui Chen, Guijin Wang</p>
+        <p class="home-pub__note">Reinforcement learning over grasp candidates for dynamic object grasping.</p>
+        <div class="home-pub__links">
+          <a href="https://arxiv.org/abs/2410.03509">Paper</a>
+          <a href="https://github.com/THU-VCLab/GAP-RL">Code</a>
+        </div>
+      </article>
+
+      <article class="home-pub">
+        <span class="home-pub__venue">RA-L 2025</span>
+        <h4 class="home-pub__title">Active-Perceptive Language-Oriented Grasp Policy for Heavily Cluttered Scenes</h4>
+        <p class="home-pub__authors">Yixiang Dai, <strong>Siang Chen</strong><sup>*</sup>, Kaiqin Yang, Dingchang Hu, Pengwei Xie, Guosheng Li, Yuan Shen, Guijin Wang</p>
+        <p class="home-pub__note">Language-oriented grasping with active perception in heavily cluttered scenes.</p>
+        <div class="home-pub__links">
+          <a href="https://doi.org/10.1109/LRA.2025.3604750">Paper</a>
+          <a href="https://www.youtube.com/watch?v=r4whdh9Q_5w">Video</a>
+        </div>
+      </article>
+
+      <article class="home-pub">
+        <span class="home-pub__venue">NeurIPS 2025</span>
+        <h4 class="home-pub__title">Rainbow Delay Compensation: A Multi-Agent Reinforcement Learning Framework for Mitigating Observation Delays</h4>
+        <p class="home-pub__authors">Songchen Fu<sup>*</sup>, <strong>Siang Chen</strong><sup>*</sup>, Shaojing Zhao, Letian Bai, Hong Liang, Ta Li, Yonghong Yan</p>
+        <p class="home-pub__note">A multi-agent RL framework for mitigating delayed observations.</p>
+        <div class="home-pub__links">
+          <a href="https://arxiv.org/abs/2505.03586">Paper</a>
         </div>
       </article>
     </div>
 
-    <div class="home-topic">
-      <div class="home-topic__head">
-        <span class="home-topic__index">04</span>
-        <h3 class="home-topic__name">Language-Guided and Multi-View Grasping</h3>
-      </div>
-      <p class="home-topic__desc">
-        Active perception and language conditioning for heavily cluttered scenes, and depth-free grasping from
-        sparse RGB observations.
-      </p>
-
-      <article class="home-pub">
-        <div class="home-pub__body">
-          <span class="home-pub__venue">RA-L 2025</span>
-          <h4 class="home-pub__title">Active-Perceptive Language-Oriented Grasp Policy for Heavily Cluttered Scenes</h4>
-          <p class="home-pub__authors">Yixiang Dai, <strong>Siang Chen</strong>, Kaiqin Yang, Dingchang Hu, Pengwei Xie, Guosheng Li, Yuan Shen, Guijin Wang</p>
-          <p class="home-pub__note">Co-first author, project leader.</p>
-          <div class="home-pub__links">
-            <a href="https://doi.org/10.1109/LRA.2025.3604750">Paper</a>
-            <a href="https://www.youtube.com/watch?v=r4whdh9Q_5w">Video</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="home-pub">
-        <div class="home-pub__body">
-          <span class="home-pub__venue">ISCAS 2026</span>
-          <h4 class="home-pub__title">Visual Geometric 6-DoF Grasping: A Multi-View Framework with Sparse RGB Observations</h4>
-          <p class="home-pub__authors">Yixiang Dai, Kaiqin Yang, Haoran Zhu, Ruiyang Li, Yongjiang Zhao, Xiaobing Feng, Huimin Ma, <strong>Siang Chen</strong>, Guijin Wang</p>
-          <p class="home-pub__note">Corresponding author.</p>
-          <div class="home-pub__links">
-            <a href="https://doi.org/10.1109/ISCAS66217.2026.11562096">Paper</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="home-pub">
-        <div class="home-pub__body">
-          <span class="home-pub__venue">arXiv 2026</span>
-          <h4 class="home-pub__title">MG-Grasp: Metric-Scale Geometric 6-DoF Grasping Framework with Sparse RGB Observations</h4>
-          <p class="home-pub__authors">Kangxu Wang, <strong>Siang Chen</strong>, Chenxing Jiang, Shaojie Shen, Yixiang Dai, Guijin Wang</p>
-          <p class="home-pub__note">Depth-free 6-DoF grasping from sparse RGB; state-of-the-art among RGB-based methods.</p>
-          <div class="home-pub__links">
-            <a href="https://arxiv.org/abs/2603.16270">Paper</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="home-pub">
-        <div class="home-pub__body">
-          <span class="home-pub__venue">IROS 2026</span>
-          <h4 class="home-pub__title">OSR-Grasp: One-shot 3D Grasp Pose Estimation via Reordering for Robotic Manipulation</h4>
-          <p class="home-pub__authors">Dingchang Hu, <strong>Siang Chen</strong>, Yixiang Dai, Huazhong Yang, Guijin Wang</p>
-          <p class="home-pub__note">Task-oriented grasp transfer to novel objects from a single annotated example.</p>
-          <div class="home-pub__links">
-            <a href="https://doi.org/10.1109/IROS61738.2026.11777297">Paper</a>
-          </div>
-        </div>
-      </article>
-    </div>
-
-    <div class="home-topic">
-      <div class="home-topic__head">
-        <span class="home-topic__index">05</span>
-        <h3 class="home-topic__name">Reinforcement Learning and 3D Perception</h3>
-      </div>
-      <p class="home-topic__desc">
-        Multi-agent reinforcement learning under delayed observations, together with 3D scene understanding
-        and SLAM work that supports the manipulation pipeline.
-      </p>
-
-      <article class="home-pub">
-        <div class="home-pub__body">
-          <span class="home-pub__venue">NeurIPS 2025</span>
-          <h4 class="home-pub__title">Rainbow Delay Compensation: A Multi-Agent Reinforcement Learning Framework for Mitigating Observation Delays</h4>
-          <p class="home-pub__authors">Songchen Fu, <strong>Siang Chen</strong>, Shaojing Zhao, Letian Bai, Hong Liang, Ta Li, Yonghong Yan</p>
-          <p class="home-pub__note">Co-first author.</p>
-          <div class="home-pub__links">
-            <a href="https://arxiv.org/abs/2505.03586">Paper</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="home-pub">
-        <div class="home-pub__body">
-          <span class="home-pub__venue">RA-L 2026</span>
-          <h4 class="home-pub__title">WaterSplat-SLAM: Photorealistic Monocular SLAM in Underwater Environment</h4>
-          <p class="home-pub__authors">Kangxu Wang, Shaofeng Zou, Chenxing Jiang, Yixiang Dai, <strong>Siang Chen</strong>, Shaojie Shen, Guijin Wang</p>
-          <p class="home-pub__note">Monocular underwater SLAM with robust tracking and photorealistic dense mapping.</p>
-          <div class="home-pub__links">
-            <a href="https://arxiv.org/abs/2604.04642">Paper</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="home-pub">
-        <div class="home-pub__body">
-          <span class="home-pub__venue">TCSVT 2024</span>
-          <h4 class="home-pub__title">Query-Guided Support Prototypes for Few-Shot 3D Indoor Segmentation</h4>
-          <p class="home-pub__authors">Dingchang Hu, <strong>Siang Chen</strong>, Huazhong Yang, Guijin Wang</p>
-          <p class="home-pub__note">Few-shot 3D indoor segmentation guided by support prototypes.</p>
-          <div class="home-pub__links">
-            <a href="https://ieeexplore.ieee.org/abstract/document/10295521">Paper</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="home-pub">
-        <div class="home-pub__body">
-          <span class="home-pub__venue">RA-L 2025</span>
-          <h4 class="home-pub__title">Variation-Robust Few-Shot 3D Affordance Segmentation for Robotic Manipulation</h4>
-          <p class="home-pub__authors">Dingchang Hu, Tianyu Sun, Pengwei Xie, <strong>Siang Chen</strong>, Huazhong Yang, Guijin Wang</p>
-          <p class="home-pub__note">Few-shot 3D affordance segmentation robust to shape variation.</p>
-          <div class="home-pub__links">
-            <a href="https://ieeexplore.ieee.org/abstract/document/10819648">Paper</a>
-          </div>
-        </div>
-      </article>
-    </div>
+    <p class="home-pub-legend"><sup>*</sup> Equal contribution. <sup>&dagger;</sup> Corresponding author.</p>
 
     <p class="home-footnote">
       For the full list of publications, see <a href="{{ base_path }}/publications/">Publications</a>

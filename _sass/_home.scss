@@ -8,7 +8,6 @@ $hp-accent-soft: #eef3fd;
 $hp-border: #e6e8eb;
 $hp-muted: #646b75;
 $hp-text: #15181c;
-$hp-figure-width: 340px;
 
 .home {
   max-width: $hp-max-width;
@@ -218,40 +217,7 @@ $hp-figure-width: 340px;
 /* ---------- Publication card (figure left, text right, compact) ---------- */
 
 .home-pub {
-  display: flex;
-  gap: 1.5rem;
   padding: 0.9rem 0;
-  align-items: flex-start;
-
-  @media (max-width: 767px) {
-    flex-direction: column;
-    gap: 0.8rem;
-  }
-}
-
-.home-pub__media {
-  flex: 0 0 $hp-figure-width;
-  max-width: $hp-figure-width;
-
-  img {
-    width: 100%;
-    height: auto;
-    display: block;
-    border-radius: 8px;
-    border: 1px solid $hp-border;
-    background: #fafafa;
-  }
-
-  @media (max-width: 767px) {
-    flex: 0 0 auto;
-    width: 100%;
-    max-width: 100%;
-  }
-}
-
-.home-pub__body {
-  flex: 1 1 auto;
-  min-width: 0;
 }
 
 .home-pub__venue {
@@ -293,6 +259,24 @@ $hp-figure-width: 340px;
   margin: 0 0 0.45rem;
 }
 
+.home-pub__authors sup {
+  font-size: 0.72em;
+  color: $hp-accent;
+  font-weight: 600;
+  margin-left: 0.05em;
+}
+
+.home-pub-legend {
+  font-size: 0.8rem;
+  color: $hp-muted;
+  margin: 0.5rem 0 0;
+
+  sup {
+    color: $hp-accent;
+    font-weight: 600;
+  }
+}
+
 .home-pub__links {
   display: flex;
   flex-wrap: wrap;
@@ -318,11 +302,9 @@ $hp-figure-width: 340px;
   }
 }
 
-/* Tail groups (04, 05) have no figures at all: lay those cards out in two
-   columns so the page stays dense instead of running long.
-   `:not(:has(img))` matches a topic whose cards carry no figure, so no extra
-   class is needed in the HTML. */
-.home-topic:not(:has(.home-pub img)) {
+/* All cards are text-only, so lay each topic out in two columns to keep the
+   page compact. */
+.home-topic {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   column-gap: 2.5rem;
