@@ -19,8 +19,9 @@ redirect_from:
       <p>
         I am a Ph.D. graduate of the <a href="http://image.ee.tsinghua.edu.cn/">Visual Computing Laboratory</a>,
         Department of Electronic Engineering, Tsinghua University, advised by Prof. Guijin Wang.
-        My research focuses on robot manipulation, embodied AI and 3D scene understanding, and I will join
-        <strong>Tencent</strong> to work on world models, reinforcement learning and game agents.
+        My research focuses on robot manipulation, embodied AI and 3D scene understanding. I am currently
+        an algorithm intern at <strong>Tencent</strong>, working on world models, reinforcement learning
+        and game agents.
       </p>
 
       <div class="home-intro__links">
@@ -246,6 +247,13 @@ redirect_from:
         </span>
       </li>
       <li class="home-timeline__item">
+        <span class="home-timeline__period">2024 – 2025</span>
+        <span class="home-timeline__main">
+          <span class="home-timeline__org">National University of Singapore</span><br>
+          <span class="home-timeline__role">Visiting Ph.D. Student in Robotics · China Scholarship Council (CSC) visiting program</span>
+        </span>
+      </li>
+      <li class="home-timeline__item">
         <span class="home-timeline__period">2017.09 – 2021.07</span>
         <span class="home-timeline__main">
           <span class="home-timeline__org">Tsinghua University</span><br>
@@ -259,24 +267,31 @@ redirect_from:
     <h2 class="home-section__title">Experience</h2>
     <ul class="home-timeline">
       <li class="home-timeline__item">
-        <span class="home-timeline__period">Upcoming</span>
+        <span class="home-timeline__period">2026.04 – Present</span>
         <span class="home-timeline__main">
           <span class="home-timeline__org">Tencent</span><br>
-          <span class="home-timeline__role">Research on world models, reinforcement learning and game agents</span>
+          <span class="home-timeline__role">Algorithm Intern · GameAgent research and development</span>
         </span>
       </li>
       <li class="home-timeline__item">
-        <span class="home-timeline__period">2023 – Present</span>
+        <span class="home-timeline__period">2025.11 – 2026.03</span>
+        <span class="home-timeline__main">
+          <span class="home-timeline__org">JD.com</span><br>
+          <span class="home-timeline__role">Algorithm Intern · Embodied algorithm and large model development</span>
+        </span>
+      </li>
+      <li class="home-timeline__item">
+        <span class="home-timeline__period">2023.03 – 2024.03</span>
         <span class="home-timeline__main">
           <span class="home-timeline__org">Shanghai AI Laboratory</span><br>
-          <span class="home-timeline__role">Research Intern · Robot manipulation and planning</span>
+          <span class="home-timeline__role">Algorithm Intern · Embodied algorithm development and research</span>
         </span>
       </li>
       <li class="home-timeline__item">
-        <span class="home-timeline__period">2020 – 2021</span>
+        <span class="home-timeline__period">2020.07 – 2021.02</span>
         <span class="home-timeline__main">
           <span class="home-timeline__org">SenseTime</span><br>
-          <span class="home-timeline__role">Research Intern · Automated iterative framework for deep learning</span>
+          <span class="home-timeline__role">Algorithm Intern · Deep learning framework development (OpenMMLab)</span>
         </span>
       </li>
     </ul>

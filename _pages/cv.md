@@ -13,6 +13,7 @@ Education
 ======
 * Ph.D. in Information and Communication Engineering, Department of Electronic Engineering, Tsinghua University, 2021 – 2026
   * Advisor: Prof. Guijin Wang
+* Visiting Ph.D. Student in Robotics, National University of Singapore, 2024 – 2025 (China Scholarship Council)
 * B.Eng. in Electronic Engineering, Department of Electronic Engineering, Tsinghua University, 2017 – 2021
 
 Publications
@@ -45,12 +46,14 @@ Skills
 
 Internships
 ======
-* Tencent (upcoming)
-  * World models, reinforcement learning and game agents
-* Spring 2023 - Present: Shanghai AI Laboratory
-  * Robot manipulation and planning
-* Fall 2020 - Spring 2021: SenseTime Group
-  * Development of an automated iterative framework for deep learning
+* 2026.04 - Present: Tencent
+  * GameAgent research and development
+* 2025.11 - 2026.03: JD.com
+  * Embodied algorithm and large model development
+* 2023.03 - 2024.03: Shanghai AI Laboratory
+  * Embodied algorithm development and research
+* 2020.07 - 2021.02: SenseTime
+  * Deep learning framework development (OpenMMLab)
 
 Awards
 ======
